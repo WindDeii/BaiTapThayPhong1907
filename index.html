@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Tinh Chi So BMI</title>
+</head>
+<body>
+
+<script>
+var a = Number(prompt("Moi nhap vao can nang: "));
+var b = Number(prompt("Moi nhap vao chieu cao: "));
+
+if (isNaN(a) || isNaN(b) || a <= 0 || b <= 0) {
+    document.writeln("Vui long nhap so hop le!");
+} else {
+    var c = a / (b * b);
+
+    if (c < 18.5) {
+        document.writeln("ban thieu can");
+    } else if (c >= 18.5 && c < 25) {
+        document.writeln("ban binh thuong");
+    } else if (c >= 25 && c < 30) {
+        document.writeln("ban thua can");
+    } else {
+        document.writeln("ban beo phi");
+    }
+
+    document.writeln("<br>BMI: " + c.toFixed(2));
+}
+</script>
+
+</body>
+</html>
